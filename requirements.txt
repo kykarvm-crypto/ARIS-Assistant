@@ -1,0 +1,6 @@
+customtkinter
+requests
+sqlite-utils
+psutil
+pywin32
+pillow
